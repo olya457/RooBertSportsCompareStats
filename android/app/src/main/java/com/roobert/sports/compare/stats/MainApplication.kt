@@ -1,4 +1,4 @@
-package com.roobertsportscomparestats
+package com.roobert.sports.compare.stats
 
 import android.app.Application
 import com.facebook.react.PackageList

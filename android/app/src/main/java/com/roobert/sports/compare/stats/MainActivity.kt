@@ -1,4 +1,4 @@
-package com.roobertsportscomparestats
+package com.roobert.sports.compare.stats
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
